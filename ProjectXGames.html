@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ProjectXGames</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #0a0a0a;
+      color: #fff;
+    }
+    header {
+      background: linear-gradient(90deg, #ff0055, #6600ff, #00eaff);
+      padding: 20px;
+      text-align: center;
+      font-size: 26px;
+      font-weight: bold;
+      letter-spacing: 2px;
+      color: #fff;
+      text-transform: uppercase;
+    }
+    nav {
+      background: #111;
+      padding: 12px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #ccc;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    nav a:hover {
+      color: #00eaff;
+      text-shadow: 0 0 8px #00eaff;
+    }
+    .banner {
+      text-align: center;
+      padding: 100px 20px;
+      background: url('images/banner.jpg') no-repeat center center/cover;
+      color: #fff;
+    }
+    .banner h1 {
+      font-size: 55px;
+      text-shadow: 0 0 15px #ff0055, 0 0 30px #00eaff;
+    }
+    .banner p {
+      font-size: 18px;
+      background: rgba(0,0,0,0.6);
+      display: inline-block;
+      padding: 10px 20px;
+      border-radius: 8px;
+      margin-top: 15px;
+      text-shadow: 0 0 5px #ff0055, 0 0 5px #00eaff;
+    }
+    .button {
+      display: inline-block;
+      margin-top: 25px;
+      padding: 15px 35px;
+      background: linear-gradient(90deg, #ff0055, #00eaff);
+      color: white;
+      font-weight: bold;
+      text-decoration: none;
+      border-radius: 8px;
+      transition: 0.4s;
+      box-shadow: 0 0 12px #00eaff;
+    }
+    .button:hover {
+      background: linear-gradient(90deg, #00ff88, #6600ff);
+      box-shadow: 0 0 20px #ff0055, 0 0 25px #00eaff;
+    }
+    section {
+      padding: 60px 20px;
+      text-align: center;
+    }
+    section h2 {
+      font-size: 32px;
+      margin-bottom: 25px;
+      color: #00eaff;
+      text-shadow: 0 0 10px #ff0055;
+    }
+    .products {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 25px;
+    }
+    .product {
+      background: #1a1a1a;
+      padding: 20px;
+      border-radius: 12px;
+      width: 260px;
+      transition: 0.3s;
+      box-shadow: 0 0 15px rgba(0, 238, 255, 0.2);
+    }
+    .product:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 20px #00eaff, 0 0 25px #ff0055;
+    }
+    .product img {
+      width: 100%;
+      border-radius: 10px;
+    }
+    .product h3 {
+      margin: 15px 0 8px;
+    }
+    footer {
+      background: #111;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+      color: #777;
+    }
+    footer a {
+      color: #00eaff;
+      text-decoration: none;
+    }
+    footer a:hover {
+      text-shadow: 0 0 8px #ff0055;
+    }
+  </style>
+</head>
+<body>
+
+<header>ProjectXGames</header>
+
+<nav>
+  <a href="#home">Home</a>
+  <a href="#products">Products</a>
+  <a href="#about">About Us</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<div class="banner" id="home">
+  <h1>Level Up Your Gaming</h1>
+  <p>🎮 Coming Soon in October!</p>
+  <a href="#products" class="button">Shop Now</a>
+</div>
+
+<section id="products">
+  <h2>🔥 Featured Products</h2>
+  <div class="products">
+
+    <div class="product">
+      <img src="images/ps5.jpg" alt="PS5 Controller">
+      <h3>DualSense PS5 Controller</h3>
+      <p>Price: 350 AED</p>
+      <a href="https://wa.me/971545251414?text=Hi!%20I%20want%20to%20buy%20the%20PS5%20Controller" class="button">Buy Now</a>
+    </div>
+
+    <div class="product">
+      <img src="images/headset.jpg" alt="Gaming Headset">
+      <h3>Pro Gaming Headset</h3>
+      <p>Price: 599 AED</p>
+      <a href="https://wa.me/971545251414?text=Hi!%20I%20want%20to%20buy%20the%20Gaming%20Headset" class="button">Buy Now</a>
+    </div>
+
+    <div class="product">
+      <img src="images/keyboard.jpg" alt="RGB Keyboard">
+      <h3>RGB Mechanical Keyboard</h3>
+      <p>Price: 650 AED</p>
+      <a href="https://wa.me/971545251414?text=Hi!%20I%20want%20to%20buy%20the%20RGB%20Keyboard" class="button">Buy Now</a>
+    </div>
+
+    <div class="product">
+      <img src="images/mouse.jpg" alt="Gaming Mouse">
+      <h3>Elite Gaming Mouse</h3>
+      <p>Price: 520 AED</p>
+      <a href="https://wa.me/971545251414?text=Hi!%20I%20want%20to%20buy%20the%20Elite%20Mouse" class="button">Buy Now</a>
+    </div>
+
+  </div>
+</section>
+
+<section id="about">
+  <h2>👾 About Us</h2>
+  <p>We are cousins from the UAE with one mission: bring the best gaming gear to gamers across the Emirates. 
+     Our products are high-quality, premium, and tested by real gamers. 
+     Whether you play casually or competitively, we’ve got the gear to take your setup to the next level.</p>
+</section>
+
+<section id="contact">
+  <h2>📩 Contact Us</h2>
+  <p>WhatsApp: <a href="https://wa.me/971545251414">+971 54 525 1414</a></p>
+  <p>Email: <a href="mailto:gamermutlaq@projectxgames.com">gamermutlaq@projectxgames.com</a></p>
+</section>
+
+<footer>
+  <p>© 2025 ProjectXGames. All rights reserved. | <a href="#">Privacy Policy</a></p>
+</footer>
+
+</body>
+</html>
